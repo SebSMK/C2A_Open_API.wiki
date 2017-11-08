@@ -1,6 +1,6 @@
 Welcome to the C2A_Open_API wiki!
 
-Remote access of Swagger editor:  
+Remote access to Swagger editor's UI:  
 $ sudo swagger project edit -s --host '0.0.0.0'
 
 Remote debug with node-inspector (to be opened in Chrome):  
