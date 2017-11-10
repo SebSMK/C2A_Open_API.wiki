@@ -5,6 +5,6 @@ $ sudo swagger project edit -s --host '0.0.0.0'
 
 Remote debug with node-inspector (to be opened in Chrome):  
 $ sudo node-inspector --no-preload  
-$ sudo nodemon --debug app.js 
-or
-$ sudo NODE_ENV=production nodemon --debug app.js 
+$ sudo nodemon --debug app.js   
+or  
+$ sudo PORT=10011 NODE_ENV=production nodemon --debug app.js 
