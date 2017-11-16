@@ -8,3 +8,5 @@ $ sudo node-inspector --no-preload
 $ sudo nodemon --debug app.js   
 or  
 $ sudo PORT=10011 NODE_ENV=dev nodemon --debug app.js 
+or  
+$ sudo PORT=10011 NODE_ENV=dummy nodemon --debug app.js 
